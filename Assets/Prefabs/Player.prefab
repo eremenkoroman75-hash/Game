@@ -16,9 +16,9 @@ GameObject:
   - component: {fileID: 4995139422969873764}
   - component: {fileID: 6791352111400041551}
   - component: {fileID: 6825678141792341979}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Player
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -110,8 +110,8 @@ Rigidbody2D:
   m_BodyType: 0
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
-  m_UseAutoMass: 0
-  m_Mass: 1
+  m_UseAutoMass: 1
+  m_Mass: 2.3465612
   m_LinearDamping: 0
   m_AngularDamping: 0.05
   m_GravityScale: 2
@@ -124,7 +124,7 @@ Rigidbody2D:
     m_Bits: 0
   m_Interpolate: 1
   m_SleepingMode: 1
-  m_CollisionDetection: 0
+  m_CollisionDetection: 1
   m_Constraints: 4
 --- !u!61 &4925668906888564936
 BoxCollider2D:
@@ -184,15 +184,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6248166aac732a74aa6f6e92306e4f96, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovementController
-  animator: {fileID: 4995139422969873764}
-  layerMask:
+  Ground:
     serializedVersion: 2
     m_Bits: 8
   groundChecker: {fileID: 2933663171829929739}
-  speed: 20
+  speed: 200
   jumpForce: 7
   jumpTime: 0.3
-  attackHandler: {fileID: 6825678141792341979}
 --- !u!95 &4995139422969873764
 Animator:
   serializedVersion: 7
@@ -385,6 +383,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 97b450ac792747143bd6194134df1aef, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerAttackScript
+  hitBox: {fileID: 1154523470153874190}
   animator: {fileID: 4995139422969873764}
 --- !u!1 &1154523470153874190
 GameObject:
@@ -396,13 +395,14 @@ GameObject:
   m_Component:
   - component: {fileID: 7455314709359024513}
   - component: {fileID: 5884294418919239849}
+  - component: {fileID: 8259125623710101810}
   m_Layer: 0
   m_Name: AttackPoint
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &7455314709359024513
 Transform:
   m_ObjectHideFlags: 0
@@ -454,6 +454,20 @@ CircleCollider2D:
   m_CompositeOrder: 0
   m_Offset: {x: -0.13085279, y: 0}
   m_Radius: 0.34951642
+--- !u!114 &8259125623710101810
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1154523470153874190}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c1ea4b799fa5e09409b28d833ed17788, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AttackZone
+  punchForce: 10000
+  parentCollider: {fileID: 4925668906888564936}
 --- !u!1 &6974391270048641228
 GameObject:
   m_ObjectHideFlags: 0
@@ -463,7 +477,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2933663171829929739}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: GroundChecker
   m_TagString: Untagged
   m_Icon: {fileID: 0}

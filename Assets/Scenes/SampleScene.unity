@@ -132,6 +132,10 @@ PrefabInstance:
       value: Player (1)
       objectReference: {fileID: 0}
     - target: {fileID: 899297918726013412, guid: b8c3e9542eed7144e8dfc31e64c54a5b, type: 3}
+      propertyPath: m_LocalScale.x
+      value: -1
+      objectReference: {fileID: 0}
+    - target: {fileID: 899297918726013412, guid: b8c3e9542eed7144e8dfc31e64c54a5b, type: 3}
       propertyPath: m_LocalPosition.x
       value: 2.17
       objectReference: {fileID: 0}
@@ -170,6 +174,22 @@ PrefabInstance:
     - target: {fileID: 899297918726013412, guid: b8c3e9542eed7144e8dfc31e64c54a5b, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1154523470153874190, guid: b8c3e9542eed7144e8dfc31e64c54a5b, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1154523470153874190, guid: b8c3e9542eed7144e8dfc31e64c54a5b, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3540341291873960132, guid: b8c3e9542eed7144e8dfc31e64c54a5b, type: 3}
+      propertyPath: m_Mass
+      value: 2.3465612
+      objectReference: {fileID: 0}
+    - target: {fileID: 3540341291873960132, guid: b8c3e9542eed7144e8dfc31e64c54a5b, type: 3}
+      propertyPath: m_UseAutoMass
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4275258671849062162, guid: b8c3e9542eed7144e8dfc31e64c54a5b, type: 3}
       propertyPath: Ground.m_Bits
@@ -1108,6 +1128,10 @@ PrefabInstance:
       value: Player
       objectReference: {fileID: 0}
     - target: {fileID: 899297918726013412, guid: b8c3e9542eed7144e8dfc31e64c54a5b, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 899297918726013412, guid: b8c3e9542eed7144e8dfc31e64c54a5b, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.47
       objectReference: {fileID: 0}
@@ -1147,9 +1171,17 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 4275258671849062162, guid: b8c3e9542eed7144e8dfc31e64c54a5b, type: 3}
-      propertyPath: Ground.m_Bits
-      value: 8
+    - target: {fileID: 1154523470153874190, guid: b8c3e9542eed7144e8dfc31e64c54a5b, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1154523470153874190, guid: b8c3e9542eed7144e8dfc31e64c54a5b, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8894683175789615420, guid: b8c3e9542eed7144e8dfc31e64c54a5b, type: 3}
+      propertyPath: m_FlipX
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
